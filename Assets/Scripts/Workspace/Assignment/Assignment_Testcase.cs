@@ -13,7 +13,7 @@ namespace Assignment
             assignment = new StudentSolution();
         }
 
-        #region Lectur
+        #region Lecture
 
         [Category("Lecture")]
         [TestCase(5, 120, TestName = "LCT01_RecursiveFactorial_5", Description = "Factorial of 5")]
